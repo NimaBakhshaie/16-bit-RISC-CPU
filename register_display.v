@@ -2,8 +2,8 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
     input clk, reset, en;
     input [15:0] register;
 
-    output reg [10:0] vga_x;       
-    output reg [9:0] vga_y;       
+    output reg [9:0] vga_x;       
+    output reg [8:0] vga_y;       
     output [2:0] register_index;
     output reg [2:0] color;   
     output reg vga_write;   
@@ -18,9 +18,9 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
     wire r;           
 
     // Combined hexadecimal sprite ROM
-    reg [2:0] memory [0:16383] /* synthesis ram_init_file = sprites/hex_combined.mif */;
+    reg [2:0] memory [0:16383] /* synthesis ram_init_file = hex_combined.mif */;
 
-    parameter [8:0] column_x_one = 9'd139,column_x_two = 9'd418,column_y = 9'd86;
+    parameter [8:0] column_x_one = 9'd139,column_x_two = 9'd418,column_y = 9'd89;
     parameter [5:0] increment_x = 6'd42,increment_y = 6'd48;
     parameter [1:0] IDLE = 2'b00,DRAW = 2'b01, NEXT = 2'b10, DONE = 2'b11;
 

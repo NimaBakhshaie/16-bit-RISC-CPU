@@ -1,0 +1,31 @@
+
+State Machine - |top|instruction_display:ID|instr_reg_disp:IRD3|y_Q
+Name y_Q.DONE y_Q.WRITE y_Q.INIT 
+y_Q.INIT 0 0 0 
+y_Q.WRITE 0 1 1 
+y_Q.DONE 1 0 1 
+
+State Machine - |top|instruction_display:ID|instr_reg_disp:IRD2|y_Q
+Name y_Q.DONE y_Q.WRITE y_Q.INIT 
+y_Q.INIT 0 0 0 
+y_Q.WRITE 0 1 1 
+y_Q.DONE 1 0 1 
+
+State Machine - |top|instruction_display:ID|instr_reg_disp:IRD1|y_Q
+Name y_Q.DONE y_Q.WRITE y_Q.INIT 
+y_Q.INIT 0 0 0 
+y_Q.WRITE 0 1 1 
+y_Q.DONE 1 0 1 
+
+State Machine - |top|instruction_display:ID|op_disp:OPD|y_Q
+Name y_Q.DONE y_Q.WRITE y_Q.INIT 
+y_Q.INIT 0 0 0 
+y_Q.WRITE 0 1 1 
+y_Q.DONE 1 0 1 
+
+State Machine - |top|register_display:REG|states
+Name states.DONE states.NEXT states.DRAW states.IDLE 
+states.IDLE 0 0 0 0 
+states.DRAW 0 0 1 1 
+states.NEXT 0 1 0 1 
+states.DONE 1 0 0 1 
