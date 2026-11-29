@@ -168,6 +168,7 @@ module op_disp (x, y, opcode, resetn, clk, VGA_X, VGA_Y, VGA_COLOR, VGA_WRITE, r
                 if (yC < 32)
                 begin
                     Y_D <= WRITE;
+                    VGA_WRITE <= 1;
                 end
                 else
                 begin
@@ -179,6 +180,7 @@ module op_disp (x, y, opcode, resetn, clk, VGA_X, VGA_Y, VGA_COLOR, VGA_WRITE, r
             DONE:
             begin
                 VGA_WRITE <= 0;
+                Y_D <= DONE;
             end
 
             default: Y_D = 3'bxxx;
@@ -269,6 +271,7 @@ module instr_reg_disp (x, y, address, resetn, clk, VGA_X, VGA_Y, VGA_COLOR, VGA_
                 if (yC < 32)
                 begin
                     Y_D <= WRITE;
+                    VGA_WRITE <= 1;
                 end
                 else
                 begin
@@ -280,6 +283,7 @@ module instr_reg_disp (x, y, address, resetn, clk, VGA_X, VGA_Y, VGA_COLOR, VGA_
             DONE:
             begin
                 VGA_WRITE <= 0;
+                Y_D <= DONE; 
             end
 
             default: Y_D = 3'bxxx;
