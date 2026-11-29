@@ -56,7 +56,7 @@ module top (KEY,CLOCK_50,VGA_R,VGA_G,VGA_B,VGA_HS,VGA_VS,VGA_BLANK_N,VGA_SYNC_N,
     
     always @(*)
     begin
-        else if (instr_disp_done) 
+        if (instr_disp_done) 
         begin 
             vga_x = vga_x_pc;
             vga_y = vga_y_pc;

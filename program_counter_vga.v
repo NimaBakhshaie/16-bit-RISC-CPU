@@ -1,22 +1,24 @@
 module pc_vga(clk,reset,en,counter,vga_write,vga_x,vga_y,color,done);
     input clk;
+    input en; 
     input reset; 
     input [7:0]counter;
 
     output [10:0] vga_x;       
     output [9:0] vga_y;     
-    output reg [2:0] color;   
+    output [2:0] color;   
     output reg vga_write; 
     output done; 
 
     wire d1,d2;
-    reg r;
+    reg x; 
+    wire r;
     wire [4:0] current_x, current_y;
     wire [9:0] pixel_address;
     wire [3:0] a,b;
 
     reg [2:0] states, next_states; 
-    parameter [2:0] IDLE = 3'b000, DRAW_ONE = 3'b001, PAUSE = 3'010,DRAW_TWO = 3'b011,DONE = 3'b100; 
+    parameter [2:0] IDLE = 3'b000, DRAW_ONE = 3'b001, PAUSE = 3'b010,DRAW_TWO = 3'b011,DONE = 3'b100; 
 
     always @(*) begin
         next_states = states; 
