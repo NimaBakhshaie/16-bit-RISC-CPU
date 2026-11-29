@@ -40,6 +40,7 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
                 else
                     next_states = DRAW;
             end
+            DONE: next_states = DONE; 
             default: next_states = IDLE;
         endcase
     end
