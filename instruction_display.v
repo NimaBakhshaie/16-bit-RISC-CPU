@@ -10,7 +10,7 @@
  * depths are supported: 3-, 6-, and 9-bit color.
  */
 
-module instruction_display(CLOCK_50, instr, KEY, start, VGA_X, VGA_Y, VGA_COLOR, VGA_WRITE, DONE);
+module instruction_display(CLOCK_50, instr, resetn, start, VGA_X, VGA_Y, VGA_COLOR, VGA_WRITE, DONE);
 	
     // default resolution. Specify a resolution in top.v
     parameter RESOLUTION = "640x480"; // "640x480" "320x240" "160x120"
@@ -27,7 +27,7 @@ module instruction_display(CLOCK_50, instr, KEY, start, VGA_X, VGA_Y, VGA_COLOR,
 
 	input wire CLOCK_50;
     input wire [15:0] instr;
-	input wire [1:0] KEY;
+	input wire resetn;
     input wire start;
 	output wire [nX-1:0] VGA_X;          
 	output wire [nY-1:0] VGA_Y;          
@@ -76,10 +76,10 @@ module instruction_display(CLOCK_50, instr, KEY, start, VGA_X, VGA_Y, VGA_COLOR,
         endcase
     end
 
-    op_disp OPD (.x(10'd312), .y(9'd329), .opcode(instr[15:12]), .resetn(KEY[0] & KEY[1]), .clk(CLOCK_50), .VGA_X(XO), .VGA_Y(YO), .VGA_COLOR(colorO), .VGA_WRITE(writeO), .ready(start), .done(op_disp_done));
-    instr_reg_disp IRD1 (.x(10'd391), .y(9'd329), .address(instr[11:9]), .resetn(KEY[0] & KEY[1]), .clk(CLOCK_50), .VGA_X(XR1), .VGA_Y(YR1), .VGA_COLOR(colorR1), .VGA_WRITE(writeR1), .blank(blank1), .ready(op_disp_done), .done(IRD1_done));
-    instr_reg_disp IRD2 (.x(10'd470), .y(9'd329), .address(instr[8:6]), .resetn(KEY[0] & KEY[1]), .clk(CLOCK_50), .VGA_X(XR2), .VGA_Y(YR2), .VGA_COLOR(colorR2), .VGA_WRITE(writeR2), .blank(blank2), .ready(IRD1_done), .done(IRD2_done));
-    instr_reg_disp IRD3 (.x(10'd549), .y(9'd329), .address(instr[5:3]), .resetn(KEY[0] & KEY[1]), .clk(CLOCK_50), .VGA_X(XR3), .VGA_Y(YR3), .VGA_COLOR(colorR3), .VGA_WRITE(writeR3), .blank(blank3), .ready(IRD2_done), .done(DONE));
+    op_disp OPD (.x(10'd312), .y(9'd329), .opcode(instr[15:12]), .resetn(resetn), .clk(CLOCK_50), .VGA_X(XO), .VGA_Y(YO), .VGA_COLOR(colorO), .VGA_WRITE(writeO), .ready(start), .done(op_disp_done));
+    instr_reg_disp IRD1 (.x(10'd391), .y(9'd329), .address(instr[11:9]), .resetn(resetn), .clk(CLOCK_50), .VGA_X(XR1), .VGA_Y(YR1), .VGA_COLOR(colorR1), .VGA_WRITE(writeR1), .blank(blank1), .ready(op_disp_done), .done(IRD1_done));
+    instr_reg_disp IRD2 (.x(10'd470), .y(9'd329), .address(instr[8:6]), .resetn(resetn), .clk(CLOCK_50), .VGA_X(XR2), .VGA_Y(YR2), .VGA_COLOR(colorR2), .VGA_WRITE(writeR2), .blank(blank2), .ready(IRD1_done), .done(IRD2_done));
+    instr_reg_disp IRD3 (.x(10'd549), .y(9'd329), .address(instr[5:3]), .resetn(resetn), .clk(CLOCK_50), .VGA_X(XR3), .VGA_Y(YR3), .VGA_COLOR(colorR3), .VGA_WRITE(writeR3), .blank(blank3), .ready(IRD2_done), .done(DONE));
 
 
     always @(*)

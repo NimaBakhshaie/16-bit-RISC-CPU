@@ -11,11 +11,11 @@ module top (KEY,CLOCK_50,VGA_R,VGA_G,VGA_B,VGA_HS,VGA_VS,VGA_BLANK_N,VGA_SYNC_N,
     wire [7:0] C;
     wire [15:0] instr, imm, DR1, DR2, WR3, num1, num2;
     wire [15:0] display;
-    wire [2:0] register_index, color_reg, color_id;
-    wire [9:0] vga_x_reg, vga_x_id; 
-    wire [8:0] vga_y_reg, vga_y_id; 
-    wire vga_write_reg, vga_write_id;
-    wire reg_disp_done;
+    wire [2:0] register_index, color_reg, color_id,color_pc;
+    wire [9:0] vga_x_reg, vga_x_id, vga_x_pc; 
+    wire [8:0] vga_y_reg, vga_y_id, vga_y_pc; 
+    wire vga_write_reg, vga_write_id,vga_write_pc;
+    wire reg_disp_done,instr_disp_done,finished;
 
     reg [9:0] vga_x;
     reg [8:0] vga_y;
@@ -40,32 +40,42 @@ module top (KEY,CLOCK_50,VGA_R,VGA_G,VGA_B,VGA_HS,VGA_VS,VGA_BLANK_N,VGA_SYNC_N,
     );
     alu ALU (.alu_opcode(alu_opcode), .num1(num1), .num2(num2), .num3(WR3), .z());
 
-    register_display REG (
-        .clk(CLOCK_50), .reset(KEY[1]), .en(KEY[0]),
+    register_display REG_VGA (
+        .clk(CLOCK_50), .reset(KEY[1] && ~finished), .en(KEY[0]),
         .vga_write(vga_write_reg), .register(display),
         .vga_x(vga_x_reg), .vga_y(vga_y_reg), .color(color_reg),
         .register_index(register_index), .d(reg_disp_done)
     );
 
-    instruction_display ID (.CLOCK_50(CLOCK_50), .instr(instr), .KEY(KEY[1:0]), 
+    instruction_display ID_VGA(.CLOCK_50(CLOCK_50), .instr(instr), .resetn(KEY[1] && KEY[0] && ~finished), 
         .start(reg_disp_done), .VGA_X(vga_x_id), .VGA_Y(vga_y_id), .VGA_COLOR(color_id),
-        .VGA_WRITE(vga_write_id));
+        .VGA_WRITE(vga_write_id),.DONE(instr_disp_done));
+
+    pc_vga PC_VGA(.clk(CLOCK_50),.reset(KEY[1] && ~finished),.en(instr_disp_done),.counter(C),
+        .vga_write(vga_write_pc),.vga_x(vga_x_pc),.vga_y(vga_y_pc),.color(color_pc),.done(finished));
     
     always @(*)
     begin
-        if (reg_disp_done)
+        else if (instr_disp_done) 
+        begin 
+            vga_x = vga_x_pc;
+            vga_y = vga_y_pc;
+            color = color_pc;
+            vga_write = vga_write_pc;
+        end 
+        else if (reg_disp_done)
         begin
-            vga_x <= vga_x_id;
-            vga_y <= vga_y_id;
-            color <= color_id;
-            vga_write <= vga_write_id;
+            vga_x = vga_x_id;
+            vga_y = vga_y_id;
+            color = color_id;
+            vga_write = vga_write_id;
         end
-        else
+        else 
         begin
-            vga_x <= vga_x_reg;
-            vga_y <= vga_y_reg;
-            color <= color_reg;
-            vga_write <= vga_write_reg;
+            vga_x = vga_x_reg;
+            vga_y = vga_y_reg;
+            color = color_reg;
+            vga_write = vga_write_reg;
         end
     end
 

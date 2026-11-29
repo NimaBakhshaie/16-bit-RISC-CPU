@@ -56,11 +56,11 @@ module pc_vga(clk,reset,en,counter,vga_write,vga_x,vga_y,color,done);
 
     assign a = counter[7:4];
     assign b = counter [3:0];
+    hex_memory hex(clk,{x?b:a,pixel_address},color);
 
     sprite_write(clk,r,d,pixel_address,current_x,current_y);
     assign r = (states == DRAW_ONE || states == DRAW_TWO);
     assign done = (states == DONE);
     assign vga_x = 139+42*x+current_x; 
     assign vga_y = 377+current_y; 
-    assign color = memory[{x?b:a,pixel_address}];
 endmodule

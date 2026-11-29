@@ -17,9 +17,6 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
     wire done;
     wire r;           
 
-    // Combined hexadecimal sprite ROM
-    reg [2:0] memory [0:16383] /* synthesis ram_init_file = hex_combined.mif */;
-
     parameter [8:0] column_x_one = 9'd139,column_x_two = 9'd418,column_y = 9'd89;
     parameter [5:0] increment_x = 6'd42,increment_y = 6'd48;
     parameter [1:0] IDLE = 2'b00,DRAW = 2'b01, NEXT = 2'b10, DONE = 2'b11;
@@ -43,7 +40,6 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
                 else
                     next_states = DRAW;
             end
-            DONE: next_states = IDLE;
             default: next_states = IDLE;
         endcase
     end
@@ -90,6 +86,7 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
         end
     end
 
+    hex_memory hex (clk,{current, pixel_address},color);
     assign r = (!reset || states != DRAW); //Reset for the sprite_write
     sprite_write sw (clk,r,done,pixel_address,current_x,current_y);
     sprite_select ss (x,register,current); 
@@ -105,7 +102,6 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
         end
 
         else begin
-            color <= memory[{current, pixel_address}];
             vga_x <= (column ? column_x_two : column_x_one)+ increment_x * x+ current_x;
             vga_y <= column_y + increment_y * y + current_y;
             vga_write <= (states == DRAW && !done);
@@ -158,4 +154,17 @@ module sprite_write(clk,reset,done,pixel_address,current_x,current_y);
 
     assign current_x = pixel_address[4:0];
     assign current_y = pixel_address[9:5];
+endmodule 
+
+module hex_memory (clk,address,color);
+    input clk; 
+    input [13:0] address; 
+    output [2:0] color;
+
+    // Combined hexadecimal sprite ROM
+    reg [2:0] memory [0:16383] /* synthesis ram_init_file = hex_combined.mif */; 
+
+    always @ (posedge clk) begin
+        color <= memory[{current, pixel_address}];
+    end 
 endmodule 
