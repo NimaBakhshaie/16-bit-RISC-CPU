@@ -15,8 +15,8 @@ module pc_vga(clk,reset,en,counter,vga_write,vga_x,vga_y,color,done);
     wire [9:0] pixel_address;
     wire [3:0] a,b;
 
-    reg [1:0] states, next_states; 
-    parameter [1:0] IDLE = 2'b00, DRAW_ONE = 2'b01, PAUSE = 2'10,DRAW_TWO = 2'b11; 
+    reg [2:0] states, next_states; 
+    parameter [2:0] IDLE = 3'b000, DRAW_ONE = 3'b001, PAUSE = 3'010,DRAW_TWO = 3'b011,DONE = 3'b100; 
 
     always @(*) begin
         next_states = states; 
@@ -31,7 +31,7 @@ module pc_vga(clk,reset,en,counter,vga_write,vga_x,vga_y,color,done);
         PAUSE:
             next_states = DRAW_TWO;
         DRAW_TWO: 
-            if (d) next_states = IDLE;
+            if (d) next_states = DONE;
             else next_states = DRAW_TWO;  
         default: next_states = IDLE; 
         endcase 
