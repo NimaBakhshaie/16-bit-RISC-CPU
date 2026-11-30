@@ -9,25 +9,25 @@ z2
 cModel Technology
 dC:/Users/nimab/Documents/ece241/16-bit-CPU/16-bit-RISC-CPU/testbenches/TOP
 valu
-Z0 !s110 1794866063
+Z0 !s110 1796060646
 !i10b 1
 !s100 ZIPbg^@GPaGZj>=mQE;H=1
 I[XaaUcO06n3IGX;MMHC>F3
 Z1 VDg1SIo80bB@j0V0VzS_@n1
-Z2 dC:/intelFPGA_lite/18.1/16-bit-RISC-CPU/testbenches/TOP
-w1794862203
+Z2 dC:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/testbenches/TOP
+Z3 w1796060041
 8../../alu.v
 F../../alu.v
 L0 1
-Z3 OV;L;10.5b;63
+Z4 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z4 !s108 1794866063.000000
-Z5 !s107 ../../top.v|../../rom.v|../../register.v|../../program_counter.v|../../control_unit.v|../../alu.v|
-Z6 !s90 -reportprogress|300|../../alu.v|../../control_unit.v|../../program_counter.v|../../register.v|../../rom.v|../../top.v|
+Z5 !s108 1796060646.000000
+Z6 !s107 ../../top.v|../../rom.v|../../register_display.v|../../register.v|../../program_counter_vga.v|../../program_counter.v|../../instruction_display.v|../../hex_rom.v|../../hex_decoder.v|../../control_unit.v|../../alu.v|
+Z7 !s90 -reportprogress|300|../../alu.v|../../control_unit.v|../../hex_decoder.v|../../hex_rom.v|../../instruction_display.v|../../program_counter.v|../../program_counter_vga.v|../../register.v|../../register_display.v|../../rom.v|../../top.v|
 !i113 1
-Z7 tCvgOpt 0
+Z8 tCvgOpt 0
 vcontrol_unit
 R0
 !i10b 1
@@ -35,116 +35,256 @@ R0
 IP]?jB2md[42n^4ekRc`;f2
 R1
 R2
-w1794862255
+R3
 8../../control_unit.v
 F../../control_unit.v
 L0 1
-R3
+R4
 r1
 !s85 0
 31
-R4
 R5
 R6
-!i113 1
 R7
-vprogram_counter
+!i113 1
+R8
+vhex_decoder
 R0
+!i10b 1
+!s100 3fR;HUhiS]hCWl[kbo`?03
+ILGEXc9P^NmS<hBfDiXOGK2
+R1
+R2
+Z9 w1796060042
+8../../hex_decoder.v
+F../../hex_decoder.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vhex_memory
+R0
+!i10b 1
+!s100 90z8GKWRh`emD<dFh?a:O3
+I@_V28TF;EN;z>gV1f]L[51
+R1
+R2
+R9
+8../../hex_rom.v
+F../../hex_rom.v
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vinstr_reg_disp
+R0
+!i10b 1
+!s100 ?E<:oT3E>g_HI6Z9<];DC3
+IQghQ;<D^5;_AQN]^PaE^:3
+R1
+R2
+R9
+Z10 8../../instruction_display.v
+Z11 F../../instruction_display.v
+L0 227
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vinstruction_display
+R0
+!i10b 1
+!s100 @bANFNaibMQ8<:jYHzihz3
+IkS=m<FOU_dUOQ@Dh[o6?23
+R1
+R2
+R9
+R10
+R11
+L0 13
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vop_disp
+R0
+!i10b 1
+!s100 CFV?BH2CW4XGAhQZP;0^I2
+I;ifN:72n857]zV5XDd=^f1
+R1
+R2
+R9
+R10
+R11
+L0 124
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vop_mem
+R0
+!i10b 1
+!s100 WQ[S38P9mVTB1b=QVY?>D1
+IE;9clgH9CR9H<nXQU[n4M0
+R1
+R2
+R9
+R10
+R11
+L0 329
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+vprogram_counter
+Z12 !s110 1794866063
 !i10b 1
 !s100 m?TS>Kb`PPE`<hDmkCl[U0
 IEij2Y2]AIN?5Rl0>zCR_D0
 R1
-R2
+Z13 dC:/intelFPGA_lite/18.1/16-bit-RISC-CPU/testbenches/TOP
 w1794849774
 8../../program_counter.v
 F../../program_counter.v
 L0 1
-R3
+R4
 r1
 !s85 0
 31
-R4
-R5
-R6
+Z14 !s108 1794866063.000000
+Z15 !s107 ../../top.v|../../rom.v|../../register.v|../../program_counter.v|../../control_unit.v|../../alu.v|
+Z16 !s90 -reportprogress|300|../../alu.v|../../control_unit.v|../../program_counter.v|../../register.v|../../rom.v|../../top.v|
 !i113 1
-R7
+R8
 vreg_8x16
-R0
+R12
 !i10b 1
 !s100 Q:AFJUaSAzYzm^IFH;4_e3
 IkOm5LQBlPXOWQ89]ffLDR1
 R1
-R2
+R13
 w1794858067
 8../../register.v
 F../../register.v
 L0 1
-R3
+R4
 r1
 !s85 0
 31
+R14
+R15
+R16
+!i113 1
+R8
+vreg_label_mem
+R0
+!i10b 1
+!s100 @7L_Z3Rkga@]8<mOZb><L3
+I]hd_a^jeTddd[WS0jJ`6f3
+R1
+R2
+R9
+R10
+R11
+L0 343
 R4
+r1
+!s85 0
+31
 R5
 R6
-!i113 1
 R7
+!i113 1
+R8
 vrom_16x16
-R0
+R12
 !i10b 1
 !s100 K>zz?IBGDnPNmMiUoX^W<0
 I>Iz@0njWYMdCZGTFhzb4N1
 R1
-R2
+R13
 w1794862057
 8../../rom.v
 F../../rom.v
 L0 1
-R3
+R4
 r1
 !s85 0
 31
-R4
-R5
-R6
+R14
+R15
+R16
 !i113 1
-R7
+R8
 vtestbench
-R0
+R12
 !i10b 1
 !s100 eSK0R@G_z3Bh=clEKa>Vl0
 IkNAUVekzDQ]nkdQOJ=ii<1
 R1
-R2
+R13
 w1794865767
 8testbench.v
 Ftestbench.v
 L0 3
-R3
+R4
 r1
 !s85 0
 31
-R4
+R14
 !s107 testbench.v|
 !s90 -reportprogress|300|testbench.v|
 !i113 1
-R7
+R8
 vtop
-R0
+R12
 !i10b 1
 !s100 :VJa`ec;SRV]6J:cHSkT>3
 I`jk?VM<@AmCSS505o]`bL1
 R1
-R2
+R13
 w1794866057
 8../../top.v
 F../../top.v
 L0 1
-R3
+R4
 r1
 !s85 0
 31
-R4
-R5
-R6
+R14
+R15
+R16
 !i113 1
-R7
+R8

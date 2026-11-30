@@ -5,7 +5,7 @@ module register_display(clk, reset, en, d, vga_write, register, vga_x, vga_y,col
     output reg [9:0] vga_x;       
     output reg [8:0] vga_y;       
     output [2:0] register_index;
-    output reg [2:0] color;   
+    output wire [2:0] color;   
     output reg vga_write;   
     output d; 
 

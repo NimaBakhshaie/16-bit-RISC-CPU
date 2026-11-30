@@ -41,17 +41,17 @@ module top (KEY,CLOCK_50,VGA_R,VGA_G,VGA_B,VGA_HS,VGA_VS,VGA_BLANK_N,VGA_SYNC_N,
     alu ALU (.alu_opcode(alu_opcode), .num1(num1), .num2(num2), .num3(WR3), .z());
 
     register_display REG_VGA (
-        .clk(CLOCK_50), .reset(KEY[1] && ~finished), .en(KEY[0]),
+        .clk(CLOCK_50), .reset(KEY[1] & ~finished), .en(KEY[0]),
         .vga_write(vga_write_reg), .register(display),
         .vga_x(vga_x_reg), .vga_y(vga_y_reg), .color(color_reg),
         .register_index(register_index), .d(reg_disp_done)
     );
 
-    instruction_display ID_VGA(.CLOCK_50(CLOCK_50), .instr(instr), .resetn(KEY[1] && KEY[0] && ~finished), 
+    instruction_display ID_VGA(.CLOCK_50(CLOCK_50), .instr(instr), .resetn(KEY[1] & ~finished), 
         .start(reg_disp_done), .VGA_X(vga_x_id), .VGA_Y(vga_y_id), .VGA_COLOR(color_id),
         .VGA_WRITE(vga_write_id),.DONE(instr_disp_done));
 
-    pc_vga PC_VGA(.clk(CLOCK_50),.reset(KEY[1] && ~finished),.en(instr_disp_done),.counter(C),
+    pc_vga PC_VGA(.clk(CLOCK_50),.reset(KEY[1] & ~finished),.en(instr_disp_done),.counter(C),
         .vga_write(vga_write_pc),.vga_x(vga_x_pc),.vga_y(vga_y_pc),.color(color_pc),.done(finished));
     
     always @(*)

@@ -1,6 +1,6 @@
 Analysis & Synthesis report for top
-Sun Nov 29 18:37:59 2026
-Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
+Mon Nov 30 13:08:21 2026
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
 
 
 ---------------------
@@ -69,9 +69,9 @@ Quartus Prime Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
 ----------------
 ; Legal Notice ;
 ----------------
-Copyright (C) 2023  Intel Corporation. All rights reserved.
+Copyright (C) 2018  Intel Corporation. All rights reserved.
 Your use of Intel Corporation's design tools, logic functions 
-and other software and tools, and any partner logic 
+and other software and tools, and its AMPP partner logic 
 functions, and any output files from any of the foregoing 
 (including device programming or simulation files), and any 
 associated documentation or information are expressly subject 
@@ -81,32 +81,31 @@ the Intel FPGA IP License Agreement, or other applicable license
 agreement, including, without limitation, that your use is for
 the sole purpose of programming logic devices manufactured by
 Intel and sold by Intel or its authorized distributors.  Please
-refer to the applicable agreement for further details, at
-https://fpgasoftware.intel.com/eula.
+refer to the applicable agreement for further details.
 
 
 
-+----------------------------------------------------------------------------------+
-; Analysis & Synthesis Summary                                                     ;
-+---------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status     ; Successful - Sun Nov 29 18:37:59 2026          ;
-; Quartus Prime Version           ; 23.1std.0 Build 991 11/28/2023 SC Lite Edition ;
-; Revision Name                   ; top                                            ;
-; Top-level Entity Name           ; top                                            ;
-; Family                          ; Cyclone V                                      ;
-; Logic utilization (in ALMs)     ; N/A                                            ;
-; Total registers                 ; 387                                            ;
-; Total pins                      ; 32                                             ;
-; Total virtual pins              ; 0                                              ;
-; Total block memory bits         ; 1,069,056                                      ;
-; Total DSP Blocks                ; 2                                              ;
-; Total HSSI RX PCSs              ; 0                                              ;
-; Total HSSI PMA RX Deserializers ; 0                                              ;
-; Total HSSI TX PCSs              ; 0                                              ;
-; Total HSSI PMA TX Serializers   ; 0                                              ;
-; Total PLLs                      ; 1                                              ;
-; Total DLLs                      ; 0                                              ;
-+---------------------------------+------------------------------------------------+
++-------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                  ;
++---------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status     ; Successful - Mon Nov 30 13:08:21 2026       ;
+; Quartus Prime Version           ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
+; Revision Name                   ; top                                         ;
+; Top-level Entity Name           ; top                                         ;
+; Family                          ; Cyclone V                                   ;
+; Logic utilization (in ALMs)     ; N/A                                         ;
+; Total registers                 ; 387                                         ;
+; Total pins                      ; 32                                          ;
+; Total virtual pins              ; 0                                           ;
+; Total block memory bits         ; 1,069,056                                   ;
+; Total DSP Blocks                ; 2                                           ;
+; Total HSSI RX PCSs              ; 0                                           ;
+; Total HSSI PMA RX Deserializers ; 0                                           ;
+; Total HSSI TX PCSs              ; 0                                           ;
+; Total HSSI PMA TX Serializers   ; 0                                           ;
+; Total PLLs                      ; 1                                           ;
+; Total DLLs                      ; 0                                           ;
++---------------------------------+---------------------------------------------+
 
 
 +---------------------------------------------------------------------------------------------------------------------------+
@@ -201,11 +200,11 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------+-------------+
 ; Processors                 ; Number      ;
 +----------------------------+-------------+
-; Number detected on machine ; 12          ;
-; Maximum allowed            ; 6           ;
+; Number detected on machine ; 16          ;
+; Maximum allowed            ; 16          ;
 ;                            ;             ;
 ; Average used               ; 1.00        ;
-; Maximum used               ; 6           ;
+; Maximum used               ; 16          ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
@@ -214,54 +213,55 @@ https://fpgasoftware.intel.com/eula.
 ;     Processor 4            ;   0.0%      ;
 ;     Processor 5            ;   0.0%      ;
 ;     Processor 6            ;   0.0%      ;
+;     Processor 7            ;   0.0%      ;
+;     Processors 8-16        ;   0.0%      ;
 +----------------------------+-------------+
 
 
-+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Source Files Read                                                                                                                                                                                     ;
-+-------------------------------------------+-----------------+-------------------------------------------------------+--------------------------------------------------------------------------------------------+---------+
-; File Name with User-Entered Path          ; Used in Netlist ; File Type                                             ; File Name with Absolute Path                                                               ; Library ;
-+-------------------------------------------+-----------------+-------------------------------------------------------+--------------------------------------------------------------------------------------------+---------+
-; program_counter_vga.v                     ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/program_counter_vga.v                                                   ;         ;
-; hex_rom.v                                 ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/hex_rom.v                                                               ;         ;
-; instruction_display.v                     ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/instruction_display.v                                                   ;         ;
-; vga_adapter_REAL/vga_pll.v                ; yes             ; User Wizard-Generated File                            ; C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_pll.v                                              ;         ;
-; vga_adapter_REAL/vga_controller.v         ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_controller.v                                       ;         ;
-; vga_adapter_REAL/vga_address_translator.v ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_address_translator.v                               ;         ;
-; vga_adapter_REAL/vga_adapter.v            ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v                                          ;         ;
-; top.v                                     ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/top.v                                                                   ;         ;
-; rom.v                                     ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/rom.v                                                                   ;         ;
-; register_display.v                        ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/register_display.v                                                      ;         ;
-; register.v                                ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/register.v                                                              ;         ;
-; program_counter.v                         ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/program_counter.v                                                       ;         ;
-; control_unit.v                            ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/control_unit.v                                                          ;         ;
-; alu.v                                     ; yes             ; User Verilog HDL File                                 ; C:/16-bit-RISC-CPU/alu.v                                                                   ;         ;
-; altsyncram.tdf                            ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/altsyncram.tdf        ;         ;
-; stratix_ram_block.inc                     ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/stratix_ram_block.inc ;         ;
-; lpm_mux.inc                               ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/lpm_mux.inc           ;         ;
-; lpm_decode.inc                            ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/lpm_decode.inc        ;         ;
-; aglobal231.inc                            ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/aglobal231.inc        ;         ;
-; a_rdenreg.inc                             ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/a_rdenreg.inc         ;         ;
-; altrom.inc                                ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/altrom.inc            ;         ;
-; altram.inc                                ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/altram.inc            ;         ;
-; altdpram.inc                              ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/altdpram.inc          ;         ;
-; db/altsyncram_uao1.tdf                    ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/altsyncram_uao1.tdf                                                  ;         ;
-; 16-bit_cpu_final_640x480_rgb111.mif       ; yes             ; Auto-Found Memory Initialization File                 ; C:/16-bit-RISC-CPU/16-bit_cpu_final_640x480_rgb111.mif                                     ;         ;
-; db/decode_3na.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/decode_3na.tdf                                                       ;         ;
-; db/decode_s2a.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/decode_s2a.tdf                                                       ;         ;
-; db/mux_ehb.tdf                            ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/mux_ehb.tdf                                                          ;         ;
-; altpll.tdf                                ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/altpll.tdf            ;         ;
-; stratix_pll.inc                           ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/stratix_pll.inc       ;         ;
-; stratixii_pll.inc                         ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/stratixii_pll.inc     ;         ;
-; cycloneii_pll.inc                         ; yes             ; Megafunction                                          ; c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/cycloneii_pll.inc     ;         ;
-; db/altpll_80u.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/altpll_80u.tdf                                                       ;         ;
-; db/altsyncram_bva1.tdf                    ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/altsyncram_bva1.tdf                                                  ;         ;
-; hex_combined                              ; yes             ; Auto-Generated Auto-Found Memory Initialization File  ; hex_combined                                                                               ;         ;
-; db/decode_u0a.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/decode_u0a.tdf                                                       ;         ;
-; db/mux_gfb.tdf                            ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/mux_gfb.tdf                                                          ;         ;
-; db/altsyncram_god1.tdf                    ; yes             ; Auto-Generated Megafunction                           ; C:/16-bit-RISC-CPU/db/altsyncram_god1.tdf                                                  ;         ;
-; CPU_Instruction_Labels_Combined           ; yes             ; Auto-Generated Auto-Found Memory Initialization File  ; CPU_Instruction_Labels_Combined                                                            ;         ;
-+-------------------------------------------+-----------------+-------------------------------------------------------+--------------------------------------------------------------------------------------------+---------+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                                               ;
++-------------------------------------------+-----------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path          ; Used in Netlist ; File Type                                             ; File Name with Absolute Path                                                                         ; Library ;
++-------------------------------------------+-----------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------+---------+
+; program_counter_vga.v                     ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter_vga.v                     ;         ;
+; hex_rom.v                                 ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/hex_rom.v                                 ;         ;
+; instruction_display.v                     ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v                     ;         ;
+; vga_adapter_REAL/vga_pll.v                ; yes             ; User Wizard-Generated File                            ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_pll.v                ;         ;
+; vga_adapter_REAL/vga_controller.v         ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_controller.v         ;         ;
+; vga_adapter_REAL/vga_address_translator.v ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_address_translator.v ;         ;
+; vga_adapter_REAL/vga_adapter.v            ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v            ;         ;
+; top.v                                     ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v                                     ;         ;
+; rom.v                                     ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/rom.v                                     ;         ;
+; register_display.v                        ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v                        ;         ;
+; register.v                                ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register.v                                ;         ;
+; program_counter.v                         ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v                         ;         ;
+; control_unit.v                            ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v                            ;         ;
+; alu.v                                     ; yes             ; User Verilog HDL File                                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v                                     ;         ;
+; altsyncram.tdf                            ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altsyncram.tdf                                ;         ;
+; stratix_ram_block.inc                     ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/stratix_ram_block.inc                         ;         ;
+; lpm_mux.inc                               ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/lpm_mux.inc                                   ;         ;
+; lpm_decode.inc                            ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/lpm_decode.inc                                ;         ;
+; aglobal181.inc                            ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/aglobal181.inc                                ;         ;
+; a_rdenreg.inc                             ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/a_rdenreg.inc                                 ;         ;
+; altrom.inc                                ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altrom.inc                                    ;         ;
+; altram.inc                                ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altram.inc                                    ;         ;
+; altdpram.inc                              ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altdpram.inc                                  ;         ;
+; db/altsyncram_uao1.tdf                    ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_uao1.tdf                    ;         ;
+; 16-bit_cpu_final_640x480_rgb111.mif       ; yes             ; Auto-Found Memory Initialization File                 ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/16-bit_cpu_final_640x480_rgb111.mif       ;         ;
+; db/decode_3na.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/decode_3na.tdf                         ;         ;
+; db/decode_s2a.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/decode_s2a.tdf                         ;         ;
+; db/mux_ehb.tdf                            ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/mux_ehb.tdf                            ;         ;
+; altpll.tdf                                ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altpll.tdf                                    ;         ;
+; stratix_pll.inc                           ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/stratix_pll.inc                               ;         ;
+; stratixii_pll.inc                         ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/stratixii_pll.inc                             ;         ;
+; cycloneii_pll.inc                         ; yes             ; Megafunction                                          ; c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/cycloneii_pll.inc                             ;         ;
+; db/altpll_80u.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altpll_80u.tdf                         ;         ;
+; db/altsyncram_bva1.tdf                    ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_bva1.tdf                    ;         ;
+; hex_combined                              ; yes             ; Auto-Generated Auto-Found Memory Initialization File  ; hex_combined                                                                                         ;         ;
+; db/decode_u0a.tdf                         ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/decode_u0a.tdf                         ;         ;
+; db/mux_gfb.tdf                            ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/mux_gfb.tdf                            ;         ;
+; db/altsyncram_god1.tdf                    ; yes             ; Auto-Generated Megafunction                           ; C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_god1.tdf                    ;         ;
++-------------------------------------------+-----------------+-------------------------------------------------------+------------------------------------------------------------------------------------------------------+---------+
 
 
 +--------------------------------------------------------------+
@@ -269,14 +269,14 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------+----------------+
 ; Resource                                    ; Usage          ;
 +---------------------------------------------+----------------+
-; Estimate of Logic utilization (ALMs needed) ; 769            ;
+; Estimate of Logic utilization (ALMs needed) ; 766            ;
 ;                                             ;                ;
-; Combinational ALUT usage for logic          ; 1031           ;
+; Combinational ALUT usage for logic          ; 1026           ;
 ;     -- 7 input functions                    ; 38             ;
-;     -- 6 input functions                    ; 355            ;
-;     -- 5 input functions                    ; 176            ;
-;     -- 4 input functions                    ; 116            ;
-;     -- <=3 input functions                  ; 346            ;
+;     -- 6 input functions                    ; 354            ;
+;     -- 5 input functions                    ; 177            ;
+;     -- 4 input functions                    ; 113            ;
+;     -- <=3 input functions                  ; 344            ;
 ;                                             ;                ;
 ; Dedicated logic registers                   ; 387            ;
 ;                                             ;                ;
@@ -291,8 +291,8 @@ https://fpgasoftware.intel.com/eula.
 ;                                             ;                ;
 ; Maximum fan-out node                        ; CLOCK_50~input ;
 ; Maximum fan-out                             ; 346            ;
-; Total fan-out                               ; 9984           ;
-; Average fan-out                             ; 6.17           ;
+; Total fan-out                               ; 9965           ;
+; Average fan-out                             ; 6.18           ;
 +---------------------------------------------+----------------+
 
 
@@ -301,18 +301,18 @@ https://fpgasoftware.intel.com/eula.
 +---------------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+-------------------------------------------------------------------------------------------------------------------------+------------------------+--------------+
 ; Compilation Hierarchy Node                              ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                     ; Entity Name            ; Library Name ;
 +---------------------------------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+-------------------------------------------------------------------------------------------------------------------------+------------------------+--------------+
-; |top                                                    ; 1031 (149)          ; 387 (0)                   ; 1069056           ; 2          ; 32   ; 0            ; |top                                                                                                                    ; top                    ; work         ;
+; |top                                                    ; 1026 (149)          ; 387 (0)                   ; 1069056           ; 2          ; 32   ; 0            ; |top                                                                                                                    ; top                    ; work         ;
 ;    |alu:ALU|                                            ; 33 (33)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|alu:ALU                                                                                                            ; alu                    ; work         ;
-;    |control_unit:CU|                                    ; 29 (29)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|control_unit:CU                                                                                                    ; control_unit           ; work         ;
-;    |instruction_display:ID_VGA|                         ; 446 (5)             ; 136 (0)                   ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA                                                                                         ; instruction_display    ; work         ;
+;    |control_unit:CU|                                    ; 26 (26)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|control_unit:CU                                                                                                    ; control_unit           ; work         ;
+;    |instruction_display:ID_VGA|                         ; 445 (5)             ; 136 (0)                   ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA                                                                                         ; instruction_display    ; work         ;
 ;       |instr_reg_disp:IRD1|                             ; 132 (50)            ; 35 (35)                   ; 0                 ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD1                                                                     ; instr_reg_disp         ; work         ;
 ;          |reg_label_mem:mem|                            ; 82 (82)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD1|reg_label_mem:mem                                                   ; reg_label_mem          ; work         ;
 ;       |instr_reg_disp:IRD2|                             ; 130 (47)            ; 33 (33)                   ; 0                 ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD2                                                                     ; instr_reg_disp         ; work         ;
 ;          |reg_label_mem:mem|                            ; 83 (83)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD2|reg_label_mem:mem                                                   ; reg_label_mem          ; work         ;
 ;       |instr_reg_disp:IRD3|                             ; 131 (49)            ; 35 (35)                   ; 0                 ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD3                                                                     ; instr_reg_disp         ; work         ;
 ;          |reg_label_mem:mem|                            ; 82 (82)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD3|reg_label_mem:mem                                                   ; reg_label_mem          ; work         ;
-;       |op_disp:OPD|                                     ; 48 (44)             ; 33 (32)                   ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|op_disp:OPD                                                                             ; op_disp                ; work         ;
-;          |op_mem:mem|                                   ; 4 (1)               ; 1 (0)                     ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|op_disp:OPD|op_mem:mem                                                                  ; op_mem                 ; work         ;
+;       |op_disp:OPD|                                     ; 47 (44)             ; 33 (32)                   ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|op_disp:OPD                                                                             ; op_disp                ; work         ;
+;          |op_mem:mem|                                   ; 3 (0)               ; 1 (0)                     ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|op_disp:OPD|op_mem:mem                                                                  ; op_mem                 ; work         ;
 ;             |altsyncram:mem_rtl_0|                      ; 3 (0)               ; 1 (0)                     ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|op_disp:OPD|op_mem:mem|altsyncram:mem_rtl_0                                             ; altsyncram             ; work         ;
 ;                |altsyncram_god1:auto_generated|         ; 3 (0)               ; 1 (1)                     ; 49152             ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|op_disp:OPD|op_mem:mem|altsyncram:mem_rtl_0|altsyncram_god1:auto_generated              ; altsyncram_god1        ; work         ;
 ;                   |mux_gfb:mux2|                        ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|instruction_display:ID_VGA|op_disp:OPD|op_mem:mem|altsyncram:mem_rtl_0|altsyncram_god1:auto_generated|mux_gfb:mux2 ; mux_gfb                ; work         ;
@@ -329,7 +329,7 @@ https://fpgasoftware.intel.com/eula.
 ;             |altsyncram_bva1:auto_generated|            ; 0 (0)               ; 1 (1)                     ; 49152             ; 0          ; 0    ; 0            ; |top|register_display:REG_VGA|hex_memory:hex|altsyncram:memory_rtl_0|altsyncram_bva1:auto_generated                     ; altsyncram_bva1        ; work         ;
 ;       |sprite_select:ss|                                ; 44 (44)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|register_display:REG_VGA|sprite_select:ss                                                                          ; sprite_select          ; work         ;
 ;       |sprite_write:sw|                                 ; 13 (13)             ; 11 (11)                   ; 0                 ; 0          ; 0    ; 0            ; |top|register_display:REG_VGA|sprite_write:sw                                                                           ; sprite_write           ; work         ;
-;    |rom_16x16:ROM|                                      ; 13 (13)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|rom_16x16:ROM                                                                                                      ; rom_16x16              ; work         ;
+;    |rom_16x16:ROM|                                      ; 12 (12)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top|rom_16x16:ROM                                                                                                      ; rom_16x16              ; work         ;
 ;    |vga_adapter:VGA|                                    ; 196 (6)             ; 38 (0)                    ; 921600            ; 0          ; 0    ; 0            ; |top|vga_adapter:VGA                                                                                                    ; vga_adapter            ; work         ;
 ;       |altsyncram:VideoMemory|                          ; 112 (0)             ; 12 (0)                    ; 921600            ; 0          ; 0    ; 0            ; |top|vga_adapter:VGA|altsyncram:VideoMemory                                                                             ; altsyncram             ; work         ;
 ;          |altsyncram_uao1:auto_generated|               ; 112 (0)             ; 12 (12)                   ; 921600            ; 0          ; 0    ; 0            ; |top|vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated                                              ; altsyncram_uao1        ; work         ;
@@ -458,9 +458,7 @@ Encoding Type:  One-Hot
 ; control_unit:CU|imm[5]                             ; control_unit:CU|immFlag ; yes                    ;
 ; control_unit:CU|imm[6]                             ; control_unit:CU|immFlag ; yes                    ;
 ; control_unit:CU|imm[2]                             ; control_unit:CU|immFlag ; yes                    ;
-; control_unit:CU|increment                          ; GND                     ; yes                    ;
-; control_unit:CU|isHalted                           ; GND                     ; yes                    ;
-; Number of user-specified and inferred latches = 9  ;                         ;                        ;
+; Number of user-specified and inferred latches = 7  ;                         ;                        ;
 +----------------------------------------------------+-------------------------+------------------------+
 Note: All latches listed above may not be present at the end of synthesis due to various synthesis optimizations.
 
@@ -504,7 +502,7 @@ Note: All latches listed above may not be present at the end of synthesis due to
 ; Number of registers using Synchronous Load   ; 128   ;
 ; Number of registers using Asynchronous Clear ; 156   ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 278   ;
+; Number of registers using Clock Enable       ; 277   ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
@@ -525,15 +523,15 @@ Note: All latches listed above may not be present at the end of synthesis due to
 +--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------------------------------------------------------------------------+
 ; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                                                   ;
 +--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------------------------------------------------------------------------+
-; 3:1                ; 10 bits   ; 20 LEs        ; 0 LEs                ; 20 LEs                 ; Yes        ; |top|vga_adapter:VGA|vga_controller:controller|yCounter[6]                                                   ;
+; 3:1                ; 10 bits   ; 20 LEs        ; 0 LEs                ; 20 LEs                 ; Yes        ; |top|vga_adapter:VGA|vga_controller:controller|yCounter[2]                                                   ;
 ; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD3|yC[1]                                                    ;
-; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD2|yC[5]                                                    ;
-; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD1|yC[5]                                                    ;
-; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|op_disp:OPD|yC[4]                                                            ;
+; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD2|yC[1]                                                    ;
+; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD1|yC[1]                                                    ;
+; 3:1                ; 6 bits    ; 12 LEs        ; 6 LEs                ; 6 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|op_disp:OPD|yC[5]                                                            ;
 ; 3:1                ; 10 bits   ; 20 LEs        ; 0 LEs                ; 20 LEs                 ; Yes        ; |top|pc_vga:PC_VGA|sprite_write:sw|pixel_address[6]                                                          ;
-; 3:1                ; 10 bits   ; 20 LEs        ; 0 LEs                ; 20 LEs                 ; Yes        ; |top|register_display:REG_VGA|sprite_write:sw|pixel_address[7]                                               ;
-; 5:1                ; 7 bits    ; 21 LEs        ; 14 LEs               ; 7 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD3|xC[6]                                                    ;
-; 5:1                ; 7 bits    ; 21 LEs        ; 14 LEs               ; 7 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD2|xC[5]                                                    ;
+; 3:1                ; 10 bits   ; 20 LEs        ; 0 LEs                ; 20 LEs                 ; Yes        ; |top|register_display:REG_VGA|sprite_write:sw|pixel_address[0]                                               ;
+; 5:1                ; 7 bits    ; 21 LEs        ; 14 LEs               ; 7 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD3|xC[2]                                                    ;
+; 5:1                ; 7 bits    ; 21 LEs        ; 14 LEs               ; 7 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD2|xC[6]                                                    ;
 ; 5:1                ; 7 bits    ; 21 LEs        ; 14 LEs               ; 7 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|instr_reg_disp:IRD1|xC[1]                                                    ;
 ; 5:1                ; 7 bits    ; 21 LEs        ; 14 LEs               ; 7 LEs                  ; Yes        ; |top|instruction_display:ID_VGA|op_disp:OPD|xC[4]                                                            ;
 ; 4:1                ; 16 bits   ; 32 LEs        ; 32 LEs               ; 0 LEs                  ; No         ; |top|alu:ALU|Mux1                                                                                            ;
@@ -1612,15 +1610,16 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
 ; arriav_ff             ; 387                         ;
+;     CLR               ; 1                           ;
 ;     CLR SCLR          ; 10                          ;
 ;     ENA               ; 88                          ;
-;     ENA CLR           ; 8                           ;
+;     ENA CLR           ; 7                           ;
 ;     ENA CLR SCLR      ; 10                          ;
 ;     ENA CLR SLD       ; 128                         ;
 ;     ENA SCLR          ; 44                          ;
 ;     SCLR              ; 37                          ;
 ;     plain             ; 62                          ;
-; arriav_lcell_comb     ; 1032                        ;
+; arriav_lcell_comb     ; 1027                        ;
 ;     arith             ; 167                         ;
 ;         0 data inputs ; 10                          ;
 ;         1 data inputs ; 108                         ;
@@ -1630,14 +1629,14 @@ Note: In order to hide this table in the UI and the text report file, please set
 ;         5 data inputs ; 9                           ;
 ;     extend            ; 38                          ;
 ;         7 data inputs ; 38                          ;
-;     normal            ; 783                         ;
+;     normal            ; 778                         ;
 ;         0 data inputs ; 1                           ;
-;         1 data inputs ; 11                          ;
-;         2 data inputs ; 58                          ;
-;         3 data inputs ; 86                          ;
-;         4 data inputs ; 105                         ;
-;         5 data inputs ; 167                         ;
-;         6 data inputs ; 355                         ;
+;         1 data inputs ; 10                          ;
+;         2 data inputs ; 59                          ;
+;         3 data inputs ; 84                          ;
+;         4 data inputs ; 102                         ;
+;         5 data inputs ; 168                         ;
+;         6 data inputs ; 354                         ;
 ;     shared            ; 44                          ;
 ;         0 data inputs ; 1                           ;
 ;         1 data inputs ; 26                          ;
@@ -1658,7 +1657,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:03     ;
+; Top            ; 00:00:05     ;
 +----------------+--------------+
 
 
@@ -1667,152 +1666,147 @@ Note: In order to hide this table in the UI and the text report file, please set
 +-------------------------------+
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
-    Info: Version 23.1std.0 Build 991 11/28/2023 SC Lite Edition
-    Info: Processing started: Sun Nov 29 18:37:49 2026
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Processing started: Mon Nov 30 13:07:59 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off 16-bit-RISC-CPU -c top
-Info (125069): Default assignment values were changed in the current version of the Quartus Prime software -- changes to default assignments values are contained in file c:/intelfpga/quartus_prime_lite_23.1/quartus/bin64/assignment_defaults.qdf
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
-Info (20030): Parallel compilation is enabled and will use 6 of the 6 processors detected
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
 Info (12021): Found 1 design units, including 1 entities, in source file program_counter_vga.v
-    Info (12023): Found entity 1: pc_vga File: C:/16-bit-RISC-CPU/program_counter_vga.v Line: 1
+    Info (12023): Found entity 1: pc_vga File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter_vga.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file hex_rom.v
-    Info (12023): Found entity 1: hex_memory File: C:/16-bit-RISC-CPU/hex_rom.v Line: 1
+    Info (12023): Found entity 1: hex_memory File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/hex_rom.v Line: 1
 Info (12021): Found 5 design units, including 5 entities, in source file instruction_display.v
-    Info (12023): Found entity 1: instruction_display File: C:/16-bit-RISC-CPU/instruction_display.v Line: 13
-    Info (12023): Found entity 2: op_disp File: C:/16-bit-RISC-CPU/instruction_display.v Line: 124
-    Info (12023): Found entity 3: instr_reg_disp File: C:/16-bit-RISC-CPU/instruction_display.v Line: 227
-    Info (12023): Found entity 4: op_mem File: C:/16-bit-RISC-CPU/instruction_display.v Line: 329
-    Info (12023): Found entity 5: reg_label_mem File: C:/16-bit-RISC-CPU/instruction_display.v Line: 343
+    Info (12023): Found entity 1: instruction_display File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 13
+    Info (12023): Found entity 2: op_disp File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 124
+    Info (12023): Found entity 3: instr_reg_disp File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 227
+    Info (12023): Found entity 4: op_mem File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 329
+    Info (12023): Found entity 5: reg_label_mem File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 343
 Info (12021): Found 1 design units, including 1 entities, in source file vga_adapter_real/vga_pll.v
-    Info (12023): Found entity 1: vga_pll File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_pll.v Line: 36
+    Info (12023): Found entity 1: vga_pll File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_pll.v Line: 36
 Info (12021): Found 1 design units, including 1 entities, in source file vga_adapter_real/vga_controller.v
-    Info (12023): Found entity 1: vga_controller File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_controller.v Line: 8
+    Info (12023): Found entity 1: vga_controller File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_controller.v Line: 8
 Info (12021): Found 1 design units, including 1 entities, in source file vga_adapter_real/vga_address_translator.v
-    Info (12023): Found entity 1: vga_address_translator File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_address_translator.v Line: 4
+    Info (12023): Found entity 1: vga_address_translator File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_address_translator.v Line: 4
 Info (12021): Found 1 design units, including 1 entities, in source file vga_adapter_real/vga_adapter.v
-    Info (12023): Found entity 1: vga_adapter File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v Line: 42
+    Info (12023): Found entity 1: vga_adapter File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v Line: 42
 Info (12021): Found 1 design units, including 1 entities, in source file top.v
-    Info (12023): Found entity 1: top File: C:/16-bit-RISC-CPU/top.v Line: 1
+    Info (12023): Found entity 1: top File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file rom.v
-    Info (12023): Found entity 1: rom_16x16 File: C:/16-bit-RISC-CPU/rom.v Line: 1
+    Info (12023): Found entity 1: rom_16x16 File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/rom.v Line: 1
 Info (12021): Found 3 design units, including 3 entities, in source file register_display.v
-    Info (12023): Found entity 1: register_display File: C:/16-bit-RISC-CPU/register_display.v Line: 1
-    Info (12023): Found entity 2: sprite_select File: C:/16-bit-RISC-CPU/register_display.v Line: 114
-    Info (12023): Found entity 3: sprite_write File: C:/16-bit-RISC-CPU/register_display.v Line: 136
+    Info (12023): Found entity 1: register_display File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 1
+    Info (12023): Found entity 2: sprite_select File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 114
+    Info (12023): Found entity 3: sprite_write File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 136
 Info (12021): Found 1 design units, including 1 entities, in source file register.v
-    Info (12023): Found entity 1: reg_8x16 File: C:/16-bit-RISC-CPU/register.v Line: 1
+    Info (12023): Found entity 1: reg_8x16 File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file program_counter.v
-    Info (12023): Found entity 1: program_counter File: C:/16-bit-RISC-CPU/program_counter.v Line: 1
+    Info (12023): Found entity 1: program_counter File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file hex_decoder.v
-    Info (12023): Found entity 1: hex_decoder File: C:/16-bit-RISC-CPU/hex_decoder.v Line: 1
+    Info (12023): Found entity 1: hex_decoder File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/hex_decoder.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file control_unit.v
-    Info (12023): Found entity 1: control_unit File: C:/16-bit-RISC-CPU/control_unit.v Line: 1
+    Info (12023): Found entity 1: control_unit File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file alu.v
-    Info (12023): Found entity 1: alu File: C:/16-bit-RISC-CPU/alu.v Line: 1
+    Info (12023): Found entity 1: alu File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 1
 Info (12127): Elaborating entity "top" for the top level hierarchy
-Info (12128): Elaborating entity "program_counter" for hierarchy "program_counter:PC" File: C:/16-bit-RISC-CPU/top.v Line: 28
-Warning (10230): Verilog HDL assignment warning at program_counter.v(13): truncated value with size 32 to match size of target (8) File: C:/16-bit-RISC-CPU/program_counter.v Line: 13
-Info (12128): Elaborating entity "rom_16x16" for hierarchy "rom_16x16:ROM" File: C:/16-bit-RISC-CPU/top.v Line: 29
-Warning (10858): Verilog HDL warning at rom.v(6): object memory_array used but never assigned File: C:/16-bit-RISC-CPU/rom.v Line: 6
-Info (12128): Elaborating entity "control_unit" for hierarchy "control_unit:CU" File: C:/16-bit-RISC-CPU/top.v Line: 35
-Warning (10270): Verilog HDL Case Statement warning at control_unit.v(20): incomplete case statement has no default case item File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "alu_opcode", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "R1", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "R2", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "R3", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "immFlag", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "loadIFlag", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "imm", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "increment", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (10240): Verilog HDL Always Construct warning at control_unit.v(20): inferring latch(es) for variable "isHalted", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "isHalted" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "increment" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[0]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[1]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[2]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[3]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[4]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[5]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[6]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[7]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[8]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[9]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[10]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[11]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[12]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[13]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[14]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "imm[15]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "loadIFlag" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "immFlag" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R3[0]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R3[1]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R3[2]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R2[0]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R2[1]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R2[2]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R1[0]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R1[1]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "R1[2]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "alu_opcode[0]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "alu_opcode[1]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (10041): Inferred latch for "alu_opcode[2]" at control_unit.v(20) File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Info (12128): Elaborating entity "reg_8x16" for hierarchy "reg_8x16:REG_8X16" File: C:/16-bit-RISC-CPU/top.v Line: 40
-Info (12128): Elaborating entity "alu" for hierarchy "alu:ALU" File: C:/16-bit-RISC-CPU/top.v Line: 41
-Warning (10270): Verilog HDL Case Statement warning at alu.v(11): incomplete case statement has no default case item File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (10240): Verilog HDL Always Construct warning at alu.v(11): inferring latch(es) for variable "num3", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (10034): Output port "z" at alu.v(4) has no driver File: C:/16-bit-RISC-CPU/alu.v Line: 4
-Info (10041): Inferred latch for "num3[0]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[1]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[2]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[3]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[4]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[5]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[6]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[7]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[8]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[9]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[10]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[11]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[12]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[13]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[14]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (10041): Inferred latch for "num3[15]" at alu.v(11) File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Info (12128): Elaborating entity "register_display" for hierarchy "register_display:REG_VGA" File: C:/16-bit-RISC-CPU/top.v Line: 48
-Warning (10230): Verilog HDL assignment warning at register_display.v(74): truncated value with size 32 to match size of target (2) File: C:/16-bit-RISC-CPU/register_display.v Line: 74
-Warning (10230): Verilog HDL assignment warning at register_display.v(79): truncated value with size 32 to match size of target (2) File: C:/16-bit-RISC-CPU/register_display.v Line: 79
-Info (12128): Elaborating entity "hex_memory" for hierarchy "register_display:REG_VGA|hex_memory:hex" File: C:/16-bit-RISC-CPU/register_display.v Line: 90
-Warning (10858): Verilog HDL warning at hex_rom.v(7): object memory used but never assigned File: C:/16-bit-RISC-CPU/hex_rom.v Line: 7
-Info (12128): Elaborating entity "sprite_write" for hierarchy "register_display:REG_VGA|sprite_write:sw" File: C:/16-bit-RISC-CPU/register_display.v Line: 92
-Warning (10230): Verilog HDL assignment warning at register_display.v(152): truncated value with size 32 to match size of target (10) File: C:/16-bit-RISC-CPU/register_display.v Line: 152
-Info (12128): Elaborating entity "sprite_select" for hierarchy "register_display:REG_VGA|sprite_select:ss" File: C:/16-bit-RISC-CPU/register_display.v Line: 93
-Info (12128): Elaborating entity "instruction_display" for hierarchy "instruction_display:ID_VGA" File: C:/16-bit-RISC-CPU/top.v Line: 52
-Warning (10270): Verilog HDL Case Statement warning at instruction_display.v(59): incomplete case statement has no default case item File: C:/16-bit-RISC-CPU/instruction_display.v Line: 59
-Warning (10240): Verilog HDL Always Construct warning at instruction_display.v(59): inferring latch(es) for variable "blank1", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/instruction_display.v Line: 59
-Warning (10240): Verilog HDL Always Construct warning at instruction_display.v(59): inferring latch(es) for variable "blank2", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/instruction_display.v Line: 59
-Warning (10240): Verilog HDL Always Construct warning at instruction_display.v(59): inferring latch(es) for variable "blank3", which holds its previous value in one or more paths through the always construct File: C:/16-bit-RISC-CPU/instruction_display.v Line: 59
-Info (10041): Inferred latch for "blank3" at instruction_display.v(59) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 59
-Info (10041): Inferred latch for "blank2" at instruction_display.v(59) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 59
-Info (10041): Inferred latch for "blank1" at instruction_display.v(59) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 59
-Info (12128): Elaborating entity "op_disp" for hierarchy "instruction_display:ID_VGA|op_disp:OPD" File: C:/16-bit-RISC-CPU/instruction_display.v Line: 79
-Warning (10230): Verilog HDL assignment warning at instruction_display.v(208): truncated value with size 32 to match size of target (7) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 208
-Warning (10230): Verilog HDL assignment warning at instruction_display.v(211): truncated value with size 32 to match size of target (6) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 211
-Info (12128): Elaborating entity "op_mem" for hierarchy "instruction_display:ID_VGA|op_disp:OPD|op_mem:mem" File: C:/16-bit-RISC-CPU/instruction_display.v Line: 147
-Warning (10858): Verilog HDL warning at instruction_display.v(337): object mem used but never assigned File: C:/16-bit-RISC-CPU/instruction_display.v Line: 337
-Warning (10230): Verilog HDL assignment warning at instruction_display.v(335): truncated value with size 32 to match size of target (4) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 335
-Info (12128): Elaborating entity "instr_reg_disp" for hierarchy "instruction_display:ID_VGA|instr_reg_disp:IRD1" File: C:/16-bit-RISC-CPU/instruction_display.v Line: 80
-Warning (10230): Verilog HDL assignment warning at instruction_display.v(311): truncated value with size 32 to match size of target (7) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 311
-Warning (10230): Verilog HDL assignment warning at instruction_display.v(314): truncated value with size 32 to match size of target (6) File: C:/16-bit-RISC-CPU/instruction_display.v Line: 314
-Info (12128): Elaborating entity "reg_label_mem" for hierarchy "instruction_display:ID_VGA|instr_reg_disp:IRD1|reg_label_mem:mem" File: C:/16-bit-RISC-CPU/instruction_display.v Line: 250
-Warning (10858): Verilog HDL warning at instruction_display.v(348): object mem used but never assigned File: C:/16-bit-RISC-CPU/instruction_display.v Line: 348
-Info (12128): Elaborating entity "pc_vga" for hierarchy "pc_vga:PC_VGA" File: C:/16-bit-RISC-CPU/top.v Line: 55
-Warning (10230): Verilog HDL assignment warning at program_counter_vga.v(93): truncated value with size 32 to match size of target (10) File: C:/16-bit-RISC-CPU/program_counter_vga.v Line: 93
-Warning (10230): Verilog HDL assignment warning at program_counter_vga.v(94): truncated value with size 32 to match size of target (9) File: C:/16-bit-RISC-CPU/program_counter_vga.v Line: 94
-Info (12128): Elaborating entity "vga_adapter" for hierarchy "vga_adapter:VGA" File: C:/16-bit-RISC-CPU/top.v Line: 84
-Info (12128): Elaborating entity "vga_address_translator" for hierarchy "vga_adapter:VGA|vga_address_translator:user_input_translator" File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v Line: 128
-Info (12128): Elaborating entity "altsyncram" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory" File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v Line: 151
-Info (12130): Elaborated megafunction instantiation "vga_adapter:VGA|altsyncram:VideoMemory" File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v Line: 151
-Info (12133): Instantiated megafunction "vga_adapter:VGA|altsyncram:VideoMemory" with the following parameter: File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v Line: 151
+Info (12128): Elaborating entity "program_counter" for hierarchy "program_counter:PC" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 28
+Warning (10230): Verilog HDL assignment warning at program_counter.v(13): truncated value with size 32 to match size of target (8) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 13
+Info (12128): Elaborating entity "rom_16x16" for hierarchy "rom_16x16:ROM" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 29
+Warning (10858): Verilog HDL warning at rom.v(6): object memory_array used but never assigned File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/rom.v Line: 6
+Info (12128): Elaborating entity "control_unit" for hierarchy "control_unit:CU" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 35
+Warning (10270): Verilog HDL Case Statement warning at control_unit.v(18): incomplete case statement has no default case item File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (10240): Verilog HDL Always Construct warning at control_unit.v(18): inferring latch(es) for variable "alu_opcode", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (10240): Verilog HDL Always Construct warning at control_unit.v(18): inferring latch(es) for variable "R1", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (10240): Verilog HDL Always Construct warning at control_unit.v(18): inferring latch(es) for variable "R2", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (10240): Verilog HDL Always Construct warning at control_unit.v(18): inferring latch(es) for variable "R3", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (10240): Verilog HDL Always Construct warning at control_unit.v(18): inferring latch(es) for variable "immFlag", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (10240): Verilog HDL Always Construct warning at control_unit.v(18): inferring latch(es) for variable "loadIFlag", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (10240): Verilog HDL Always Construct warning at control_unit.v(18): inferring latch(es) for variable "imm", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[0]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[1]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[2]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[3]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[4]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[5]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[6]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[7]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[8]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[9]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[10]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[11]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[12]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[13]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[14]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "imm[15]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "loadIFlag" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "immFlag" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R3[0]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R3[1]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R3[2]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R2[0]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R2[1]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R2[2]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R1[0]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R1[1]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "R1[2]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "alu_opcode[0]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "alu_opcode[1]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (10041): Inferred latch for "alu_opcode[2]" at control_unit.v(18) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Info (12128): Elaborating entity "reg_8x16" for hierarchy "reg_8x16:REG_8X16" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 40
+Info (12128): Elaborating entity "alu" for hierarchy "alu:ALU" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 41
+Warning (10270): Verilog HDL Case Statement warning at alu.v(11): incomplete case statement has no default case item File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (10240): Verilog HDL Always Construct warning at alu.v(11): inferring latch(es) for variable "num3", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (10034): Output port "z" at alu.v(4) has no driver File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 4
+Info (10041): Inferred latch for "num3[0]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[1]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[2]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[3]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[4]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[5]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[6]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[7]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[8]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[9]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[10]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[11]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[12]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[13]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[14]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (10041): Inferred latch for "num3[15]" at alu.v(11) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Info (12128): Elaborating entity "register_display" for hierarchy "register_display:REG_VGA" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 48
+Warning (10230): Verilog HDL assignment warning at register_display.v(74): truncated value with size 32 to match size of target (2) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 74
+Warning (10230): Verilog HDL assignment warning at register_display.v(79): truncated value with size 32 to match size of target (2) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 79
+Info (12128): Elaborating entity "hex_memory" for hierarchy "register_display:REG_VGA|hex_memory:hex" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 90
+Warning (10858): Verilog HDL warning at hex_rom.v(7): object memory used but never assigned File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/hex_rom.v Line: 7
+Info (12128): Elaborating entity "sprite_write" for hierarchy "register_display:REG_VGA|sprite_write:sw" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 92
+Warning (10230): Verilog HDL assignment warning at register_display.v(152): truncated value with size 32 to match size of target (10) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 152
+Info (12128): Elaborating entity "sprite_select" for hierarchy "register_display:REG_VGA|sprite_select:ss" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/register_display.v Line: 93
+Info (12128): Elaborating entity "instruction_display" for hierarchy "instruction_display:ID_VGA" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 52
+Warning (10270): Verilog HDL Case Statement warning at instruction_display.v(59): incomplete case statement has no default case item File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 59
+Warning (10240): Verilog HDL Always Construct warning at instruction_display.v(59): inferring latch(es) for variable "blank1", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 59
+Warning (10240): Verilog HDL Always Construct warning at instruction_display.v(59): inferring latch(es) for variable "blank2", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 59
+Warning (10240): Verilog HDL Always Construct warning at instruction_display.v(59): inferring latch(es) for variable "blank3", which holds its previous value in one or more paths through the always construct File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 59
+Info (10041): Inferred latch for "blank3" at instruction_display.v(59) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 59
+Info (10041): Inferred latch for "blank2" at instruction_display.v(59) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 59
+Info (10041): Inferred latch for "blank1" at instruction_display.v(59) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 59
+Info (12128): Elaborating entity "op_disp" for hierarchy "instruction_display:ID_VGA|op_disp:OPD" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 79
+Warning (10230): Verilog HDL assignment warning at instruction_display.v(208): truncated value with size 32 to match size of target (7) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 208
+Warning (10230): Verilog HDL assignment warning at instruction_display.v(211): truncated value with size 32 to match size of target (6) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 211
+Info (12128): Elaborating entity "op_mem" for hierarchy "instruction_display:ID_VGA|op_disp:OPD|op_mem:mem" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 147
+Warning (10858): Verilog HDL warning at instruction_display.v(337): object mem used but never assigned File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 337
+Warning (10230): Verilog HDL assignment warning at instruction_display.v(335): truncated value with size 32 to match size of target (4) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 335
+Info (12128): Elaborating entity "instr_reg_disp" for hierarchy "instruction_display:ID_VGA|instr_reg_disp:IRD1" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 80
+Warning (10230): Verilog HDL assignment warning at instruction_display.v(311): truncated value with size 32 to match size of target (7) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 311
+Warning (10230): Verilog HDL assignment warning at instruction_display.v(314): truncated value with size 32 to match size of target (6) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 314
+Info (12128): Elaborating entity "reg_label_mem" for hierarchy "instruction_display:ID_VGA|instr_reg_disp:IRD1|reg_label_mem:mem" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 250
+Warning (10858): Verilog HDL warning at instruction_display.v(348): object mem used but never assigned File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 348
+Info (12128): Elaborating entity "pc_vga" for hierarchy "pc_vga:PC_VGA" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 55
+Warning (10230): Verilog HDL assignment warning at program_counter_vga.v(93): truncated value with size 32 to match size of target (10) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter_vga.v Line: 93
+Warning (10230): Verilog HDL assignment warning at program_counter_vga.v(94): truncated value with size 32 to match size of target (9) File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter_vga.v Line: 94
+Info (12128): Elaborating entity "vga_adapter" for hierarchy "vga_adapter:VGA" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 84
+Info (12128): Elaborating entity "vga_address_translator" for hierarchy "vga_adapter:VGA|vga_address_translator:user_input_translator" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v Line: 128
+Info (12128): Elaborating entity "altsyncram" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v Line: 151
+Info (12130): Elaborated megafunction instantiation "vga_adapter:VGA|altsyncram:VideoMemory" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v Line: 151
+Info (12133): Instantiated megafunction "vga_adapter:VGA|altsyncram:VideoMemory" with the following parameter: File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v Line: 151
     Info (12134): Parameter "width_a" = "3"
     Info (12134): Parameter "width_b" = "3"
     Info (12134): Parameter "intended_device_family" = "Cyclone V"
@@ -1829,21 +1823,21 @@ Info (12133): Instantiated megafunction "vga_adapter:VGA|altsyncram:VideoMemory"
     Info (12134): Parameter "power_up_uninitialized" = "FALSE"
     Info (12134): Parameter "init_file" = "16-Bit_CPU_FINAL_640x480_RGB111.mif"
 Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_uao1.tdf
-    Info (12023): Found entity 1: altsyncram_uao1 File: C:/16-bit-RISC-CPU/db/altsyncram_uao1.tdf Line: 34
-Info (12128): Elaborating entity "altsyncram_uao1" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated" File: c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/altsyncram.tdf Line: 792
+    Info (12023): Found entity 1: altsyncram_uao1 File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_uao1.tdf Line: 33
+Info (12128): Elaborating entity "altsyncram_uao1" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated" File: c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altsyncram.tdf Line: 791
 Info (12021): Found 1 design units, including 1 entities, in source file db/decode_3na.tdf
-    Info (12023): Found entity 1: decode_3na File: C:/16-bit-RISC-CPU/db/decode_3na.tdf Line: 23
-Info (12128): Elaborating entity "decode_3na" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated|decode_3na:decode2" File: C:/16-bit-RISC-CPU/db/altsyncram_uao1.tdf Line: 47
+    Info (12023): Found entity 1: decode_3na File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/decode_3na.tdf Line: 22
+Info (12128): Elaborating entity "decode_3na" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated|decode_3na:decode2" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_uao1.tdf Line: 46
 Info (12021): Found 1 design units, including 1 entities, in source file db/decode_s2a.tdf
-    Info (12023): Found entity 1: decode_s2a File: C:/16-bit-RISC-CPU/db/decode_s2a.tdf Line: 23
-Info (12128): Elaborating entity "decode_s2a" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated|decode_s2a:rden_decode_b" File: C:/16-bit-RISC-CPU/db/altsyncram_uao1.tdf Line: 48
+    Info (12023): Found entity 1: decode_s2a File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/decode_s2a.tdf Line: 22
+Info (12128): Elaborating entity "decode_s2a" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated|decode_s2a:rden_decode_b" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_uao1.tdf Line: 47
 Info (12021): Found 1 design units, including 1 entities, in source file db/mux_ehb.tdf
-    Info (12023): Found entity 1: mux_ehb File: C:/16-bit-RISC-CPU/db/mux_ehb.tdf Line: 23
-Info (12128): Elaborating entity "mux_ehb" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated|mux_ehb:mux3" File: C:/16-bit-RISC-CPU/db/altsyncram_uao1.tdf Line: 50
-Info (12128): Elaborating entity "vga_pll" for hierarchy "vga_adapter:VGA|vga_pll:mypll" File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v Line: 173
-Info (12128): Elaborating entity "altpll" for hierarchy "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component" File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_pll.v Line: 53
-Info (12130): Elaborated megafunction instantiation "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component" File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_pll.v Line: 53
-Info (12133): Instantiated megafunction "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component" with the following parameter: File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_pll.v Line: 53
+    Info (12023): Found entity 1: mux_ehb File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/mux_ehb.tdf Line: 22
+Info (12128): Elaborating entity "mux_ehb" for hierarchy "vga_adapter:VGA|altsyncram:VideoMemory|altsyncram_uao1:auto_generated|mux_ehb:mux3" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_uao1.tdf Line: 49
+Info (12128): Elaborating entity "vga_pll" for hierarchy "vga_adapter:VGA|vga_pll:mypll" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v Line: 173
+Info (12128): Elaborating entity "altpll" for hierarchy "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_pll.v Line: 53
+Info (12130): Elaborated megafunction instantiation "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_pll.v Line: 53
+Info (12133): Instantiated megafunction "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component" with the following parameter: File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_pll.v Line: 53
     Info (12134): Parameter "operation_mode" = "NORMAL"
     Info (12134): Parameter "intended_device_family" = "Cyclone II"
     Info (12134): Parameter "lpm_type" = "altpll"
@@ -1856,50 +1850,50 @@ Info (12133): Instantiated megafunction "vga_adapter:VGA|vga_pll:mypll|altpll:al
     Info (12134): Parameter "clk0_multiply_by" = "1"
     Info (12134): Parameter "clk0_duty_cycle" = "50"
 Info (12021): Found 1 design units, including 1 entities, in source file db/altpll_80u.tdf
-    Info (12023): Found entity 1: altpll_80u File: C:/16-bit-RISC-CPU/db/altpll_80u.tdf Line: 26
-Info (12128): Elaborating entity "altpll_80u" for hierarchy "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component|altpll_80u:auto_generated" File: c:/intelfpga/quartus_prime_lite_23.1/quartus/libraries/megafunctions/altpll.tdf Line: 898
-Info (12128): Elaborating entity "vga_controller" for hierarchy "vga_adapter:VGA|vga_controller:controller" File: C:/16-bit-RISC-CPU/vga_adapter_REAL/vga_adapter.v Line: 188
-Warning (12020): Port "ordered port 0" on the entity instantiation of "mem" is connected to a signal of width 32. The formal width of the signal in the module is 14.  The extra bits will be ignored. File: C:/16-bit-RISC-CPU/instruction_display.v Line: 250
-Warning (12020): Port "ordered port 0" on the entity instantiation of "mem" is connected to a signal of width 32. The formal width of the signal in the module is 14.  The extra bits will be ignored. File: C:/16-bit-RISC-CPU/instruction_display.v Line: 250
+    Info (12023): Found entity 1: altpll_80u File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altpll_80u.tdf Line: 25
+Info (12128): Elaborating entity "altpll_80u" for hierarchy "vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component|altpll_80u:auto_generated" File: c:/intelfpga_lite/18.1/quartus/libraries/megafunctions/altpll.tdf Line: 897
+Info (12128): Elaborating entity "vga_controller" for hierarchy "vga_adapter:VGA|vga_controller:controller" File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/vga_adapter_REAL/vga_adapter.v Line: 188
+Warning (12020): Port "ordered port 0" on the entity instantiation of "mem" is connected to a signal of width 32. The formal width of the signal in the module is 14.  The extra bits will be ignored. File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 250
+Warning (12020): Port "ordered port 0" on the entity instantiation of "mem" is connected to a signal of width 32. The formal width of the signal in the module is 14.  The extra bits will be ignored. File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 250
 Info (276014): Found 4 instances of uninferred RAM logic
-    Info (276007): RAM logic "instruction_display:ID_VGA|instr_reg_disp:IRD3|reg_label_mem:mem|mem" is uninferred due to asynchronous read logic File: C:/16-bit-RISC-CPU/instruction_display.v Line: 348
-    Info (276007): RAM logic "instruction_display:ID_VGA|instr_reg_disp:IRD2|reg_label_mem:mem|mem" is uninferred due to asynchronous read logic File: C:/16-bit-RISC-CPU/instruction_display.v Line: 348
-    Info (276007): RAM logic "instruction_display:ID_VGA|instr_reg_disp:IRD1|reg_label_mem:mem|mem" is uninferred due to asynchronous read logic File: C:/16-bit-RISC-CPU/instruction_display.v Line: 348
-    Info (276004): RAM logic "rom_16x16:ROM|memory_array" is uninferred due to inappropriate RAM size File: C:/16-bit-RISC-CPU/rom.v Line: 6
-Warning (113028): 4 out of 16 addresses are uninitialized. The Quartus Prime software will initialize them to "0". There are 1 warnings found, and 1 warnings are reported. File: C:/16-bit-RISC-CPU/rom.mif Line: 1
-    Warning (113027): Addresses ranging from 12 to 15 are not initialized File: C:/16-bit-RISC-CPU/rom.mif Line: 1
-Warning (14026): LATCH primitive "instruction_display:ID_VGA|blank1" is permanently enabled File: C:/16-bit-RISC-CPU/instruction_display.v Line: 55
-Warning (14026): LATCH primitive "instruction_display:ID_VGA|blank2" is permanently enabled File: C:/16-bit-RISC-CPU/instruction_display.v Line: 55
-Warning (14026): LATCH primitive "instruction_display:ID_VGA|blank3" is permanently enabled File: C:/16-bit-RISC-CPU/instruction_display.v Line: 55
-Warning (14026): LATCH primitive "control_unit:CU|R1[2]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|R1[1]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|R1[0]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|immFlag" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 5
-Warning (14026): LATCH primitive "control_unit:CU|loadIFlag" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 5
-Warning (14026): LATCH primitive "alu:ALU|num3[12]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[8]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[4]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[0]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[13]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[9]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[5]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[1]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[14]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[10]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[6]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[2]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[15]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[11]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[7]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "alu:ALU|num3[3]" is permanently enabled File: C:/16-bit-RISC-CPU/alu.v Line: 11
-Warning (14026): LATCH primitive "control_unit:CU|R2[2]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|R2[0]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|R2[1]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|alu_opcode[0]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|alu_opcode[1]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|R3[0]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|R3[1]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-Warning (14026): LATCH primitive "control_unit:CU|R3[2]" is permanently enabled File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
+    Info (276007): RAM logic "instruction_display:ID_VGA|instr_reg_disp:IRD3|reg_label_mem:mem|mem" is uninferred due to asynchronous read logic File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 348
+    Info (276007): RAM logic "instruction_display:ID_VGA|instr_reg_disp:IRD2|reg_label_mem:mem|mem" is uninferred due to asynchronous read logic File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 348
+    Info (276007): RAM logic "instruction_display:ID_VGA|instr_reg_disp:IRD1|reg_label_mem:mem|mem" is uninferred due to asynchronous read logic File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 348
+    Info (276004): RAM logic "rom_16x16:ROM|memory_array" is uninferred due to inappropriate RAM size File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/rom.v Line: 6
+Warning (113028): 4 out of 16 addresses are uninitialized. The Quartus Prime software will initialize them to "0". There are 1 warnings found, and 1 warnings are reported. File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/rom.mif Line: 1
+    Warning (113027): Addresses ranging from 12 to 15 are not initialized File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/rom.mif Line: 1
+Warning (14026): LATCH primitive "instruction_display:ID_VGA|blank1" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 55
+Warning (14026): LATCH primitive "instruction_display:ID_VGA|blank2" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 55
+Warning (14026): LATCH primitive "instruction_display:ID_VGA|blank3" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/instruction_display.v Line: 55
+Warning (14026): LATCH primitive "control_unit:CU|R1[2]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|R1[1]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|R1[0]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|immFlag" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 6
+Warning (14026): LATCH primitive "control_unit:CU|loadIFlag" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 6
+Warning (14026): LATCH primitive "alu:ALU|num3[12]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[8]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[4]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[0]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[13]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[9]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[5]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[1]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[14]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[10]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[6]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[2]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[15]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[11]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[7]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "alu:ALU|num3[3]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/alu.v Line: 11
+Warning (14026): LATCH primitive "control_unit:CU|R2[2]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|R2[0]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|R2[1]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|alu_opcode[0]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|alu_opcode[1]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|R3[0]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|R3[1]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+Warning (14026): LATCH primitive "control_unit:CU|R3[2]" is permanently enabled File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
 Info (19000): Inferred 3 megafunctions from design logic
     Info (276029): Inferred altsyncram megafunction from the following design logic: "pc_vga:PC_VGA|hex_memory:hex|memory_rtl_0" 
         Info (286033): Parameter OPERATION_MODE set to ROM
@@ -1947,11 +1941,11 @@ Info (12133): Instantiated megafunction "pc_vga:PC_VGA|hex_memory:hex|altsyncram
     Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
     Info (12134): Parameter "INIT_FILE" = "hex_combined"
 Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_bva1.tdf
-    Info (12023): Found entity 1: altsyncram_bva1 File: C:/16-bit-RISC-CPU/db/altsyncram_bva1.tdf Line: 32
+    Info (12023): Found entity 1: altsyncram_bva1 File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_bva1.tdf Line: 31
 Info (12021): Found 1 design units, including 1 entities, in source file db/decode_u0a.tdf
-    Info (12023): Found entity 1: decode_u0a File: C:/16-bit-RISC-CPU/db/decode_u0a.tdf Line: 23
+    Info (12023): Found entity 1: decode_u0a File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/decode_u0a.tdf Line: 22
 Info (12021): Found 1 design units, including 1 entities, in source file db/mux_gfb.tdf
-    Info (12023): Found entity 1: mux_gfb File: C:/16-bit-RISC-CPU/db/mux_gfb.tdf Line: 22
+    Info (12023): Found entity 1: mux_gfb File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/mux_gfb.tdf Line: 22
 Info (12130): Elaborated megafunction instantiation "instruction_display:ID_VGA|op_disp:OPD|op_mem:mem|altsyncram:mem_rtl_0"
 Info (12133): Instantiated megafunction "instruction_display:ID_VGA|op_disp:OPD|op_mem:mem|altsyncram:mem_rtl_0" with the following parameter:
     Info (12134): Parameter "OPERATION_MODE" = "ROM"
@@ -1965,48 +1959,48 @@ Info (12133): Instantiated megafunction "instruction_display:ID_VGA|op_disp:OPD|
     Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
     Info (12134): Parameter "INIT_FILE" = "CPU_Instruction_Labels_Combined"
 Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_god1.tdf
-    Info (12023): Found entity 1: altsyncram_god1 File: C:/16-bit-RISC-CPU/db/altsyncram_god1.tdf Line: 30
+    Info (12023): Found entity 1: altsyncram_god1 File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altsyncram_god1.tdf Line: 29
 Warning (12241): 2 hierarchies have connectivity warnings - see the Connectivity Checks report folder
-Warning (13012): Latch control_unit:CU|imm[7] has unsafe behavior File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/16-bit-RISC-CPU/program_counter.v Line: 10
-Warning (13012): Latch control_unit:CU|imm[3] has unsafe behavior File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/16-bit-RISC-CPU/program_counter.v Line: 10
-Warning (13012): Latch control_unit:CU|imm[8] has unsafe behavior File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/16-bit-RISC-CPU/program_counter.v Line: 10
-Warning (13012): Latch control_unit:CU|imm[4] has unsafe behavior File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/16-bit-RISC-CPU/program_counter.v Line: 10
-Warning (13012): Latch control_unit:CU|imm[5] has unsafe behavior File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/16-bit-RISC-CPU/program_counter.v Line: 10
-Warning (13012): Latch control_unit:CU|imm[6] has unsafe behavior File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/16-bit-RISC-CPU/program_counter.v Line: 10
-Warning (13012): Latch control_unit:CU|imm[2] has unsafe behavior File: C:/16-bit-RISC-CPU/control_unit.v Line: 20
-    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/16-bit-RISC-CPU/program_counter.v Line: 10
+Warning (13012): Latch control_unit:CU|imm[7] has unsafe behavior File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 10
+Warning (13012): Latch control_unit:CU|imm[3] has unsafe behavior File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 10
+Warning (13012): Latch control_unit:CU|imm[8] has unsafe behavior File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 10
+Warning (13012): Latch control_unit:CU|imm[4] has unsafe behavior File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 10
+Warning (13012): Latch control_unit:CU|imm[5] has unsafe behavior File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 10
+Warning (13012): Latch control_unit:CU|imm[6] has unsafe behavior File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 10
+Warning (13012): Latch control_unit:CU|imm[2] has unsafe behavior File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/control_unit.v Line: 18
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal program_counter:PC|C[0] File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/program_counter.v Line: 10
 Warning (13024): Output pins are stuck at VCC or GND
-    Warning (13410): Pin "VGA_SYNC_N" is stuck at VCC File: C:/16-bit-RISC-CPU/top.v Line: 6
+    Warning (13410): Pin "VGA_SYNC_N" is stuck at VCC File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/top.v Line: 6
 Info (286030): Timing-Driven Synthesis is running
 Info (17049): 4 registers lost all their fanouts during netlist optimizations.
-Info (144001): Generated suppressed messages file C:/16-bit-RISC-CPU/output_files/top.map.smsg
+Info (144001): Generated suppressed messages file C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/output_files/top.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 5 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
-Warning: RST port on the PLL is not properly connected on instance vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component|altpll_80u:auto_generated|generic_pll1. The reset port on the PLL should be connected. If the PLL loses lock for any reason, you might need to manually reset the PLL in order to re-establish lock to the reference clock. File: C:/16-bit-RISC-CPU/db/altpll_80u.tdf Line: 34
+Warning: RST port on the PLL is not properly connected on instance vga_adapter:VGA|vga_pll:mypll|altpll:altpll_component|altpll_80u:auto_generated|generic_pll1. The reset port on the PLL should be connected. If the PLL loses lock for any reason, you might need to manually reset the PLL in order to re-establish lock to the reference clock. File: C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/db/altpll_80u.tdf Line: 33
     Info: Must be connected
-Info (21057): Implemented 1363 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 1358 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 3 input pins
     Info (21059): Implemented 29 output pins
-    Info (21061): Implemented 1196 logic cells
+    Info (21061): Implemented 1191 logic cells
     Info (21064): Implemented 132 RAM segments
     Info (21065): Implemented 1 PLLs
     Info (21062): Implemented 2 DSP elements
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 87 warnings
-    Info: Peak virtual memory: 4907 megabytes
-    Info: Processing ended: Sun Nov 29 18:37:59 2026
-    Info: Elapsed time: 00:00:10
-    Info: Total CPU time (on all processors): 00:00:20
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 85 warnings
+    Info: Peak virtual memory: 4947 megabytes
+    Info: Processing ended: Mon Nov 30 13:08:21 2026
+    Info: Elapsed time: 00:00:22
+    Info: Total CPU time (on all processors): 00:00:36
 
 
 +------------------------------------------+
 ; Analysis & Synthesis Suppressed Messages ;
 +------------------------------------------+
-The suppressed messages can be found in C:/16-bit-RISC-CPU/output_files/top.map.smsg.
+The suppressed messages can be found in C:/Users/nimab/Documents/ece241/16-bit-CPU/vga-fixes-final/output_files/top.map.smsg.
 
 
