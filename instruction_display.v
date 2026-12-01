@@ -1,26 +1,14 @@
 `default_nettype none
 
-/* This Verilog code demonstrates use of the VGA output window in the DESim GUI. The demo reads
- * an image from a memory and displays this image on the VGA output. After the image has been 
- * displayed, the code illuminates LEDR[9].
- *
- * Three levels of VGA resolution are supported in this example: 640x480, 320x240, and 160x120.
- * The resolution is set in the Verilog file top.v and must match that selected in the DESim GUI 
- * within the VGA output window. The color depth of the image is set in the file top.v. Three 
- * depths are supported: 3-, 6-, and 9-bit color.
- */
-
 module instruction_display(CLOCK_50, instr, resetn, start, VGA_X, VGA_Y, VGA_COLOR, VGA_WRITE, DONE);
 	
-    // default resolution. Specify a resolution in top.v
-    parameter RESOLUTION = "640x480"; // "640x480" "320x240" "160x120"
 
-    // default color depth. Specify a color depth in top.v
-    parameter COLOR_DEPTH = 3; // 9 6 3
+    parameter RESOLUTION = "640x480";
 
-    // specify the number of bits needed for an X (column) pixel coordinate on the VGA display
+    parameter COLOR_DEPTH = 3;
+
     parameter nX = 10;
-    // specify the number of bits needed for a Y (row) pixel coordinate on the VGA display
+
     parameter nY = 9;
 
     parameter [3:0] NOP = 4'b0000, ADD = 4'b0001, SUB = 4'b0010, LOAD = 4'b0011, LOADI = 4'b0100, AND = 4'b0101, OR = 4'b0110, HALT = 4'b1111;
@@ -35,15 +23,10 @@ module instruction_display(CLOCK_50, instr, resetn, start, VGA_X, VGA_Y, VGA_COL
     output wire VGA_WRITE;
     output wire DONE;
 
-    /* The following signals are needed for connections to the VGA adapter. These signals
-     * would be needed if the demo code were to write to pixels using their x, y addresses, but
-     * this example only reads the contents of the video memory and displays it. Since this 
-     * example does not write to individual pixels except when reading from the video memory, 
-     * the signals below are used only as placeholders. */
-	wire [COLOR_DEPTH-1:0] colorO, colorR1, colorR2, colorR3;        // used as placeholder
-    wire [nX-1:0] XO, XR1, XR2, XR3;                     // used as placeholder
-    wire [nY-1:0] YO, YR1, YR2, YR3;                     // used as placeholder
-    wire writeO, writeR1, writeR2, writeR3;                          // used as placeholder
+	wire [COLOR_DEPTH-1:0] colorO, colorR1, colorR2, colorR3;  
+    wire [nX-1:0] XO, XR1, XR2, XR3;                     
+    wire [nY-1:0] YO, YR1, YR2, YR3;                     
+    wire writeO, writeR1, writeR2, writeR3;                          
     reg [COLOR_DEPTH-1:0] MUX_color;
     reg [nX-1:0] MUX_x;
     reg [nY-1:0] MUX_y;
@@ -134,8 +117,6 @@ module op_disp (x, y, opcode, resetn, clk, VGA_X, VGA_Y, VGA_COLOR, VGA_WRITE, r
 
     parameter INIT = 3'b001, WRITE = 3'b010, DONE = 3'b100;
 
-    //reg [9:0] xVal = x;
-    //reg [8:0] yVal = y;
     reg [6:0] xC = 0;
     reg [5:0] yC = 0;
     
